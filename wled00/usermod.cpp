@@ -13,6 +13,25 @@
 //gets called once at boot. Do all initialization that doesn't depend on network here
 void userSetup()
 {
+    // Pin definitions
+    const uint8_t LED1_RS485_nSE_3V3 = 25;
+    const uint8_t LED2_RS485_nSE_3V3 = 13;
+    const uint8_t LED3_RS485_nSE_3V3 = 26;
+    const uint8_t LED4_RS485_nSE_3V3 = 2;
+    const uint8_t LED5_RS485_nSE_3V3 = 22;
+
+    // Configure all to be RS485
+    pinMode(LED1_RS485_nSE_3V3, OUTPUT);
+    pinMode(LED2_RS485_nSE_3V3, OUTPUT);
+    pinMode(LED3_RS485_nSE_3V3, OUTPUT);
+    pinMode(LED4_RS485_nSE_3V3, OUTPUT);
+    pinMode(LED5_RS485_nSE_3V3, OUTPUT);
+
+    digitalWrite(LED1_RS485_nSE_3V3, HIGH);
+    digitalWrite(LED2_RS485_nSE_3V3, HIGH);
+    digitalWrite(LED3_RS485_nSE_3V3, HIGH);
+    digitalWrite(LED4_RS485_nSE_3V3, HIGH);
+    digitalWrite(LED5_RS485_nSE_3V3, HIGH);
 
 }
 
